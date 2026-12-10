@@ -86,12 +86,16 @@
 %-------------------------------------------------------------------------------
 \newcommand*{\fontdir}[1][fonts/]{%
   \def\@fontdir{#1}%
-  \setmainfont{et-book}[
-    Path=\@fontdir/et-book/,
-    UprightFont=et-book-roman-line-figures.ttf,
-    BoldFont=et-book-bold-line-figures.ttf,
-    ItalicFont=et-book-display-italic-old-style-figures.ttf,
-    BoldItalicFont=et-book-display-italic-old-style-figures.ttf
+  % Geist Serif (SIL OFL), the same font as dundalia.github.io. It ships one weight
+  % and no italic, so bold and italic are synthesized.
+  \setmainfont{GeistSerif-Regular.ttf}[
+    Path=\@fontdir/geist-serif/,
+    BoldFont=GeistSerif-Regular.ttf,
+    BoldFeatures={FakeBold=1.5},
+    ItalicFont=GeistSerif-Regular.ttf,
+    ItalicFeatures={FakeSlant=0.2},
+    BoldItalicFont=GeistSerif-Regular.ttf,
+    BoldItalicFeatures={FakeBold=1.5, FakeSlant=0.2}
   ]%
 }
 \newcommand*{\googlescholaricon}{\raisebox{-0.15ex}{\includegraphics[height=1.05em]{images/icons/google-scholar.png}}}
