@@ -80,7 +80,7 @@
 ## 🤝 Service and Leadership
 
 ### Teaching Assistant
-**INF8245AE Machine Learning -- Polytechnique Montréal** | *Fall 2026*
+**INF8245AE Machine Learning, Polytechnique Montréal** | *Fall 2026*
 
 
 ### Research Mentor
@@ -93,13 +93,13 @@
 
 - Managing the official conference website and digital presence for the 2026 edition.
 
-### Teaching Assistant - Summer High School Internships
+### Teaching Assistant, Summer High School Internships
 **MILA** | *Summer 2025*
 
 - Designed and delivered educational workshops on Machine Learning and Probability for high school students.
 
 ### Co-Creator and Technical Lead
-**[UILO -- Career Orientation Platform](https://www.uilo.it)** | *Sep 2024 - Present*
+**[UILO, Career Orientation Platform](https://www.uilo.it)** | *Sep 2024 - Present*
 
 - Built UILO, a career orientation platform for post-secondary education with university and career databases and psychometry-based recommendations.
 
