@@ -57,8 +57,8 @@
 **MATS (ML Alignment & Theory Scholars)** | *Jun 2026 - Present*
 
 - Mentored by Mirko Bronzi and Damiano Fornasiere (LawZero).
-- Selected for the Summer 2026 cohort (~5% acceptance rate); continued into the extension phase from Sep 2026.
-- Studying introspection in language models; first output: the Cross-Model In-Context Neurofeedback preprint.
+- Selected for the Summer 2026 cohort (~5% acceptance rate), then continued into the extension phase from Sep 2026.
+- Researching introspection and white-box monitoring in language models.
 
 ### Participant
 **ARENA 7.0 (Alignment Research Engineer Accelerator)** | *Jan - Feb 2026*
@@ -68,13 +68,13 @@
 ### Machine Learning Engineer
 **Loop AI Labs Inc.** | *Sep 2022 - Dec 2024*
 
-- Built time-series forecasting models (e.g., power consumption) and email classification systems for client projects; part-time, then full-time from Sep 2023.
+- Built time-series forecasting models (e.g., power consumption) and email classification systems for client projects.
 - Co-supervised a master's thesis titled "Self Assessment Tool for Medical Exam Candidates" in collaboration with the University of Padova.
 
 ### Research Intern, NII International Internship Program
 **National Institute of Informatics (NII)** | *Mar 2023 - Aug 2023*
 
-- Selected through the University of Bologna's nomination; supervised by Akiko Aizawa and Paolo Torroni.
+- Selected through the University of Bologna's nomination, supervised by Akiko Aizawa and Paolo Torroni.
 - Developed TWOLAR (ECIR 2024, oral), a 3B LLM-distilled passage reranker that set the state of the art on BEIR at publication.
 
 ## 🤝 Service and Leadership
@@ -82,11 +82,6 @@
 ### Teaching Assistant
 **INF8245AE Machine Learning -- Polytechnique Montréal** | *Fall 2026*
 
-
-### Research Mentor
-**Fatima Al-Fihri Predoctoral Fellowship** | *Fall 2026*
-
-- Mentoring a fellow on a machine learning research project through the Fatima Institute for Global AI Research, a program supporting prospective PhD applicants from low- and middle-income countries.
 
 ### Research Mentor
 **SPAR (Supervised Program for Alignment Research)** | *Fall 2026*
@@ -115,9 +110,9 @@
 
 ## Additional Information
 
-- **Reviewing:** ICLR 2027; CoLLAs 2026; MemAgents Workshop at ICLR 2026.
+- **Reviewing:** ICLR 2027, CoLLAs 2026, MemAgents Workshop at ICLR 2026.
 - **Talks:** CADmium, Science Coffee at the ESA Advanced Concepts Team (Feb 2026).
 - **Recognition:** Selected Participant, Y Combinator AI Startup School (Jun 2025).
-- **Languages:** English (professional proficiency); Italian (native proficiency).
+- **Languages:** English (professional proficiency), Italian (native proficiency).
 
-*Generated on October 26, 2026. For the latest version, see [dundalia.github.io/CV/cv.pdf](https://dundalia.github.io/CV/cv.pdf).*
+*Generated on December 9, 2026. For the latest version, see [dundalia.github.io/CV/cv.pdf](https://dundalia.github.io/CV/cv.pdf).*
