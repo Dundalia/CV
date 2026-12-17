@@ -21,7 +21,7 @@
 ### BSc in Mathematics (Grade: 110/110)
 **University of Florence** | *Sep 2017 - Mar 2021*
 
-- Thesis: Big Deviations for Markov Chains. [thesis](https://github.com/Freddavide/Freddavide/blob/main/elaborato_B036_Baldelli_Davide.pdf)
+- Thesis: Large Deviations for Markov Chains. [thesis](https://github.com/Freddavide/Freddavide/blob/main/elaborato_B036_Baldelli_Davide.pdf)
 
 ## 📄 Publications
 
@@ -43,7 +43,7 @@
 
 - **CADmium: Fine-Tuning Code Language Models for Text-Driven Sequential CAD Design**
   - Prashant Govindarajan\*, **Davide Baldelli**\*, Jay Pathak, Quentin Fournier, Sarath Chandar · [paper](https://arxiv.org/abs/2507.09792) [code](https://github.com/chandar-lab/CADmium)
-  - *TMLR 2026*
+  - *TMLR 2025*
 
 - **TWOLAR: A TWO-Step LLM-Augmented Distillation Method for Passage Reranking**
   - **Davide Baldelli**, Junfeng Jiang, Akiko Aizawa, Paolo Torroni · [paper](https://arxiv.org/abs/2403.17759) [code](https://github.com/Dundalia/TWOLAR)
@@ -82,6 +82,11 @@
 ### Teaching Assistant
 **INF8245AE Machine Learning, Polytechnique Montréal** | *Fall 2026*
 
+
+### Research Mentor
+**Fatima Al-Fihri Predoctoral Fellowship** | *Fall 2026*
+
+- Mentoring a fellow on a machine learning research project through the Fatima Institute for Global AI Research, a program supporting prospective PhD applicants from low- and middle-income countries.
 
 ### Research Mentor
 **SPAR (Supervised Program for Alignment Research)** | *Fall 2026*
