@@ -91,11 +91,11 @@
   \setmainfont{GeistSerif-Regular.ttf}[
     Path=\@fontdir/geist-serif/,
     BoldFont=GeistSerif-Regular.ttf,
-    BoldFeatures={FakeBold=1.5},
+    BoldFeatures={FakeBold=3.5},
     ItalicFont=GeistSerif-Regular.ttf,
     ItalicFeatures={FakeSlant=0.2},
     BoldItalicFont=GeistSerif-Regular.ttf,
-    BoldItalicFeatures={FakeBold=1.5, FakeSlant=0.2}
+    BoldItalicFeatures={FakeBold=3.5, FakeSlant=0.2}
   ]%
 }
 \newcommand*{\googlescholaricon}{\raisebox{-0.15ex}{\includegraphics[height=1.05em]{images/icons/google-scholar.png}}}

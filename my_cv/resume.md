@@ -27,15 +27,15 @@
 
 - **Cross-Model In-Context Neurofeedback Reveals (Limited) Activation Control in LLMs**
   - **Davide Baldelli**, Robyn Kozierok, Mirko Bronzi, Damiano Fornasiere · [paper](https://arxiv.org/abs/2610.20179) [code](https://github.com/Dundalia/control-with-neurofeedback)
-  - *Under review*
+  - *ICLR 2027*
+
+- **Probabilistic Calibration Is a Trainable Capability in Language Models**
+  - **Davide Baldelli**, Sruthi Kuriakose, Maryam Hashemzadeh, Amal Zouaq, Sarath Chandar · [paper](https://arxiv.org/abs/2605.11845) [code](https://github.com/chandar-lab/calibration-finetuning)
+  - *ICLR 2027*
 
 - **φTD: Distributional Reinforcement Learning using Characteristic Functions**
   - Thomas Mousseau, Tyler Kastner, **Davide Baldelli**, Amir-massoud Farahmand · [paper](https://neurips.cc/virtual/2026/loc/paris/poster/154745)
   - *NeurIPS 2026*
-
-- **Probabilistic Calibration Is a Trainable Capability in Language Models**
-  - **Davide Baldelli**, Sruthi Kuriakose, Maryam Hashemzadeh, Amal Zouaq, Sarath Chandar · [paper](https://arxiv.org/abs/2605.11845) [code](https://github.com/chandar-lab/calibration-finetuning)
-  - *Under review*
 
 - **LLMs Can't Play Hangman: On the Necessity of a Private Working Memory for Language Agents**
   - **Davide Baldelli**, Ali Parviz, Amal Zouaq, Sarath Chandar · [paper](https://arxiv.org/abs/2601.06973) [code](https://github.com/chandar-lab/Hangman)
@@ -115,4 +115,4 @@
 - **Recognition:** Selected Participant, Y Combinator AI Startup School (Jun 2025).
 - **Languages:** English (professional proficiency), Italian (native proficiency).
 
-*Generated on December 9, 2026. For the latest version, see [dundalia.github.io/CV/cv.pdf](https://dundalia.github.io/CV/cv.pdf).*
+*Generated on December 17, 2026. For the latest version, see [dundalia.github.io/CV/cv.pdf](https://dundalia.github.io/CV/cv.pdf).*
